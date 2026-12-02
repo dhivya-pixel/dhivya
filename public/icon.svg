@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <rect x="136" y="72" width="240" height="368" rx="32" fill="#e2e8f0"/>
+  <rect x="136" y="216" width="240" height="12" fill="#94a3b8"/>
+  <rect x="196" y="116" width="120" height="16" rx="8" fill="#10b981"/>
+  <rect x="196" y="270" width="120" height="16" rx="8" fill="#f59e0b"/>
+  <circle cx="380" cy="120" r="64" fill="#10b981"/>
+  <text x="380" y="146" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#0f172a" text-anchor="middle">AI</text>
+</svg>

@@ -1,0 +1,4 @@
+project_id = "smartfridge"
+
+[functions.fridge-ai]
+verify_jwt = false
